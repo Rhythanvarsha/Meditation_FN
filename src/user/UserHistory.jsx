@@ -59,7 +59,7 @@ const UserHistory = () => {
 
     try {
       await axios.post(
-        `https://meditation-backend-1.onrender.com/complete/${completeId}`,
+        `https://meditation-backend-1.onrender.com/api/history/complete/${completeId}`,
         {},
         { headers: { Authorization: `Bearer ${token}` } }
       );
